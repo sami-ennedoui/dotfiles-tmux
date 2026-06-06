@@ -19,6 +19,12 @@ and any other true-color terminal.
 - vi-mode copy with `v` / `V` / `Ctrl-v` and vim-like search
 - Auto-save/restore of sessions via [tmux-resurrect] + [tmux-continuum]
 
+> **On the prefix:** the config declares the prefix as `Ctrl+Space`. On my own
+> machine I actually trigger it from **Caps Lock**, remapped to **F13** at the OS
+> level and configured to behave like a modifier key rather than a toggle — so in
+> practice it acts like an extra `Ctrl`. That remap lives *outside* tmux, so on your
+> setup `Ctrl+Space` works as-is; change `set -g prefix` if you'd prefer something else.
+
 ## Requirements
 
 - tmux **3.0+** (developed on 3.5a)
